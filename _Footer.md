@@ -1,1 +1,1 @@
-© 2025 btcwoot All rights reserved.
+Copyright 2019-2025 btcwoot All rights reserved
