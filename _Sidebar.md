@@ -1,1 +1,1 @@
-The top leading cryptocurrency exchange in the world supporting multiple currencies such as Bitcoin, Litecoin, and Ether as well as stablecoins like USD Coin and Tether
+The top leading cryptocurrency exchange in the world supporting multiple currencies such as Bitcoin, Litecoin, and Ether as well as Stablecoins like USD Coin and Tether
